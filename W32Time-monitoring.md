@@ -77,4 +77,5 @@ Status codes by Windows:
 |**SERVICE_START_PENDING**<br><br>0x00000002|The service is starting.|
 |**SERVICE_STOP_PENDING**<br><br>0x00000003|The service is stopping.|
 |**SERVICE_STOPPED**<br><br>0x00000001|The service is not running.|
+
 [SERVICE_STATUS (winsvc.h) - Win32 apps | Microsoft Learn](https://learn.microsoft.com/en-us/windows/win32/api/winsvc/ns-winsvc-service_status)

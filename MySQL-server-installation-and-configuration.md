@@ -39,14 +39,14 @@ apt install zabbix-agent2
 systemctl restart zabbix-agent2  
 systemctl enable zabbix-agent2
 ```
-Configure ip, hostname and stuff
+Configure ip, hostname and other parameters 
 ```
 nano /etc/zabbix/zabbix_agent2.conf
 ```
 ``` bash
 # Server=192.168.175.100
 # ListenPort=10050
-# Hostname=zabbix-srv  
+# Hostname=srv-yk-sql
 # RefreshActiveChecks=5
 # HeartbeatFrequency=60
 # AllowRoot=0

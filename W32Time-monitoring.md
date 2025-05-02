@@ -87,6 +87,7 @@ Comments:
 
 ### Status codes by Windows:
 
+Command:
 `sc query W32Time`
 
 |Value|Meaning|

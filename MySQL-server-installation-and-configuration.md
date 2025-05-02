@@ -66,7 +66,7 @@ nano /lib/systemd/system/zabbix-agent2.service
 ``` bash
 mysql -u root -p
 # Enter password
-mysql> CREATE USER 'zbx_monitor'@'%' IDENTIFIED BY 'Pa$$w0rd';
+mysql> CREATE USER 'zbx_monitor'@'%' IDENTIFIED BY 'password';
 mysql> GRANT REPLICATION CLIENT,PROCESS,SHOW DATABASES,SHOW VIEW ON *.* TO 'zbx_monitor'@'%';
 mysql> quit;
 ```

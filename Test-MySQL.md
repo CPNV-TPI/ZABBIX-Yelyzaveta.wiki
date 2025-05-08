@@ -32,8 +32,6 @@ done
 sudo ./generate_failed_connections.sh
 ```
 
-![[Pasted image 20250501112052.png]]
-
 ``` bash
 #!/bin/bash
 # Infinite loop to run failed MySQL login attempts
